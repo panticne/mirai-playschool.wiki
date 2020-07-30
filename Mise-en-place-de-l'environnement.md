@@ -33,7 +33,7 @@ Saisissez ensuite le mot de passe généré par keepass. Si ce compte tombe entr
 
 Une fois le mot de passe changé, vous êtes libres d'installer ou non telnet. L'implémentation actuellement fournie permet à Mirai d'uniquement se connecter via telnet.
 ```
-sudo apt get update
+sudo apt-get update
 sudo apt-get install telnetd
 sudo /etc/init.d/openbsd-interd restart
 ```
