@@ -35,7 +35,7 @@ Une fois le mot de passe changé, vous êtes libres d'installer ou non telnet. L
 ```
 sudo apt-get update
 sudo apt-get install telnetd
-sudo /etc/init.d/openbsd-interd restart
+sudo /etc/init.d/openbsd-inetd restart
 ```
 
 Vous allez ensuite vous connecter en root sur la carte et saisir le mot de passe du compte root
