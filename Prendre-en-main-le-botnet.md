@@ -1,10 +1,10 @@
 # Prise en main du botnet
 Vous allez avoir dans ce chapitre, une explication concernant le code de cnc.py bruter.py et de loader.py
-
+Pour plus d'informations, n'hésitez pas à aller lire les commentaires présents dans le code. Des commentaires au format docstring ont été implémenté et permette d'expliquer le fonctionnement de chaque méthode.
 ## Pré-requis
 - Exécuter cnc.py sur la même machine que client-annonce-joueur.py
 - Python3, pip3 installé
-
+- Serveur web accessible dans le réseau
 ## cnc.py
 Ce fichier représente le serveur de contrôle. C'est lui qui est chargé de commander les bots. Il s'agit d'une version simplifiée de Mirai.
 
@@ -68,7 +68,23 @@ Par exemple, lorsque le serveur envoie ['ping', target], la requête est parsée
 
 Toutes sortes de choses peuvent êtres faites avec le bot. Seule votre imagination peut vous limiter (et une bonne sécurité..). Vous pourriez par exemple utiliser vos bots afin d'effectuer du minage de cryptomonnaie.
 
+Plusieurs façons sont envisageables pour l'installation du bot sur la cible. Il est possible d'utiliser le loader.py ou de directement mettre en place l'infection lors de l'analyse. Mais si aucune vérification n'est faîtes avant de télécharger le bot, plusieurs instances de bots pourraient tourner sur une même machine.
 ## loader.py
+C'est ce logiciel qui va s'occuper de télécharger le bot sur la cible trouvée lors de la phase de recherche d'hôtes et ainsi d'avoir une liste centralisée. Le loader se lance ainsi
+```
+python3 loader.py --ip_server <ip du serveur web> --file <fichier contenant les cibles>
+```
+Il faudra passer en paramètre l'adresse IP de votre serveur web afin de pouvoir effectuer le téléchargement du code bruter.py, il faut également fournir le fichier généré par bruter.py afin de pouvoir se connecter sur nos potentiels futurs bots.
 
+Le loader va aller lire ce qui se trouve dans le fichier et tenter de se connecter sur chaque machine. L'application n'est pas multithreadé, vous pourriez vous baser sur bruter.py afin d'implémenter du multithreading sur le loader.py
 
+Une fois le loader connecté il va télécharger à l'aide de wget votre bot à la ressource _http://<ip_server>/bot.py_, donner les droits d'exécution sur ce fichier et lancer le programme à l'aide de nohup. Une fois ces trois actions effectuées, le loader se déconnecte et passe à la machine suivante.
+
+## Améliorez votre botnet
+
+Il existe plusieurs architectures de botnet et plusieurs façon d'effectuer une des actions décrites dans ce document. Il serait intéressant d'utiliser le CNC comme chef d'orchestre. Ce dernier repartirait les tâches de façon équitables entre les ressources afin d'optimiser les scans, login, etc. Une implémentation où un bot ne commence pas immédiatement à scanner mais attende que le CNC envoie la requête permettant de commencer un scan avec des paramètres qu'il doit utiliser serait intéressant (fournir une plage d'adresse par exemple).
+
+Vous aurez tous la même base de code, si vous l'utilisez sans la modifier vous ne serez sûrement pas avantagé, au mieux, égalité avec les autres joueurs. Soyez créatifs et implémentez tout type de solutions. La difficulté peut facilement être implémentée.
+
+Référez vous aux règle du jeu présente dans le wiki afin de savoir de quelle façon implémenter votre botnet afin d'obtenir des points.
 
