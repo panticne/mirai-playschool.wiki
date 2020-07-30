@@ -73,8 +73,6 @@ A noter également que seul le premier joueur a avoir infecté une carte obtiend
 
 Le script _auto-join-python.py_ permet de chercher à reconnecter en permanence la carte au serveur une fois que celui-ci est lancé. Nous gardons ainsi en permanence la main sur la carte. Le script étant lancé avec le compte root, il est impossible pour un élève connecté sur une carte d'arrêter le monitoring. Même dans le cas où un élève a la capacité de fermer telnet ou SSH, il lui sera impossible d'arrêter l'application. Nous gardons donc ainsi la main sur la carte et l'utilisation du reverse shell permet d'effectuer des actions sur la carte, comme par exemple installer un nouveau fichier de monitoring, kill des processus, redémarrer la carte, l'éteindre, etc.
 
-L'implémentation idéale serait d'utiliser ZFS sur les cartes et restaurer le snapshot d'avant partie à chaque reboot de la carte. Ainsi nous pouvons laisser plus de liberté aux élèves afin de jouer avec le matériel.
-
 Au lancement du client 5 threads sont crées (et de nouveaux peuvent être ajoutés en imitant le modèle existant) à l'aide de create_workers et create_jobs. 
 
 Un thread sert à se connecter au serveur et à écouter les requêtes, 3 threads servent à monitorer les défis et le dernier sert à envoyer périodiquement le score.
@@ -120,3 +118,4 @@ Vous retrouverez sur ce [wiki](https://github.com/panticne/mirai-playschool/wiki
 - Implémenter un système d'authentification sur le serveur et les cartes, afin d'éviter qu'un élève ne se connecte sur le socket et puisse exécuter des commandes en utilisateurs privilégiés.
 - Implémenter des config.ini afin de setup une partie une seule fois et plus simplement qu'en ressaisissant à chaque fois des paramètres.
 - Implémenter un moyen de générer des adresses IPs aléatoires à chaque redémarrage de Raspberry Pi.
+- Utiliser ZFS sur les cartes et restaurer le snapshot d'avant partie à chaque reboot de la carte. Ainsi nous pouvons laisser plus de liberté aux élèves afin de jouer avec le matériel.
