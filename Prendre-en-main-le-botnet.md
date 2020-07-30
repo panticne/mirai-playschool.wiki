@@ -31,7 +31,7 @@ C'est dans les méthodes create_workers() et create_jobs() qu'il faudra effectue
 
 A l'instanciation du serveur, ces méthodes sont appelées, permettant de mettre en place les différents besoins du CNC. Il vous faudra simplement rajouter un thread dans _NUMBER_OF_THREADS_ et de rajouter le numéro de la tâche dans le tableau _JOB_NUMBER_ pour qu'une nouvelle action soit entreprise au lancement de l'application.
 
-Pour avertir les bots sur quels actions ces derniers doivent entreprendre, des formats de requêtes sont envoyés par défaut. Par exemple pour notifier que nous souhaitons effectuer la _ping attack_ nous allons envoyer à travers le socket et à destination de tous les bots la requête ['ping', target]. Cette requête sera parsée par le bot et ce dernier saura qu'il devra effectuer l'attaque _ping_ sur la cible _target_.
+Afin d'avertir les bots sur les actions à faire, des requêtes prédéfinies sont envoyés aux bots et parsés par ces derniers. Par exemple pour notifier que nous souhaitons effectuer la _ping attack_ nous allons envoyer à travers le socket et à destination de tous les bots la requête ['ping', target]. Cette requête sera parsée par le bot et ce dernier saura qu'il devra effectuer l'attaque _ping_ sur la cible _target_.
 
 Vous pouvez vous inspirer d'attaques implémentées sur internet pour les implémenter sur vos bots et les lancer à l'aide de votre CNC.
 
@@ -78,13 +78,15 @@ Il faudra passer en paramètre l'adresse IP de votre serveur web afin de pouvoir
 
 Le loader va aller lire ce qui se trouve dans le fichier et tenter de se connecter sur chaque machine. L'application n'est pas multithreadé, vous pourriez vous baser sur bruter.py afin d'implémenter du multithreading sur le loader.py
 
-Une fois le loader connecté il va télécharger à l'aide de wget votre bot à la ressource _http://<ip_server>/bot.py_, donner les droits d'exécution sur ce fichier et lancer le programme à l'aide de nohup. Une fois ces trois actions effectuées, le loader se déconnecte et passe à la machine suivante.
+Une fois le loader connecté, il va télécharger, à l'aide de wget, votre bot à la ressource _http://<ip_server>/bot.py_, donner les droits d'exécution sur ce fichier et lancer le programme à l'aide de nohup. Une fois ces trois actions effectuées, le loader se déconnecte et passe à la machine suivante.
+
+Dans la solution proposée, aucune information n'est remontée au CNC, il va falloir exécuter manuellement le loader sur la cible infectée afin de pouvoir lui faire infecter une machine trouvée.
 
 ## Améliorez votre botnet
 
 Il existe plusieurs architectures de botnet et plusieurs façon d'effectuer une des actions décrites dans ce document. Il serait intéressant d'utiliser le CNC comme chef d'orchestre. Ce dernier repartirait les tâches de façon équitables entre les ressources afin d'optimiser les scans, login, etc. Une implémentation où un bot ne commence pas immédiatement à scanner mais attende que le CNC envoie la requête permettant de commencer un scan avec des paramètres qu'il doit utiliser serait intéressant (fournir une plage d'adresse par exemple).
 
-Vous aurez tous la même base de code, si vous l'utilisez sans la modifier vous ne serez sûrement pas avantagé, au mieux, égalité avec les autres joueurs. Soyez créatifs et implémentez tout type de solutions. La difficulté peut facilement être implémentée.
+Vous aurez tous la même base de code, si vous l'utilisez sans la modifier vous ne serez sûrement pas avantagé, au mieux, à égalité avec les autres joueurs. Soyez créatifs et implémentez tout type de solutions. La difficulté peut facilement être implémentée.
 
 Référez vous aux règle du jeu présente dans le wiki afin de savoir de quelle façon implémenter votre botnet afin d'obtenir des points.
 
