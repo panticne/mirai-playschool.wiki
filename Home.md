@@ -6,7 +6,7 @@ La documentation représentant le fascicule des règles du jeu se trouve [ici](h
 
 La documentation permettant à un élève de comprendre le botnet est présente [ici](https://github.com/panticne/mirai-playschool/wiki/Prendre-en-main-le-botnet)
 
-La documentation permettant au professeur de lancer une partie se trouvent [ici](https://github.com/panticne/mirai-playschool/wiki/Mise-en-place-de-l'environnement) pour installer les cartes
+Les documentations permettant au professeur de lancer une partie se trouvent [ici](https://github.com/panticne/mirai-playschool/wiki/Mise-en-place-de-l'environnement) pour installer les cartes
 et [ici](https://github.com/panticne/mirai-playschool/wiki/Lancer-une-partie-et-la-monitorer) pour monitorer une partie
 
 La documentation permettant à une personne de comprendre l'architecture du jeu se trouve [ici](https://github.com/panticne/mirai-playschool/wiki/Architecture-du-jeu)
