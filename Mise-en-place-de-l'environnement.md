@@ -92,4 +92,4 @@ Cette version de configuration est celle utilisée lors des différents tests lo
 
 Vous pouvez ensuite créer une image de la carte que vous venez de configurer et la déployer sur toutes vos autres cartes.
 
-Afin de monitorer l'attaque, installez le fichier _attack_monitor.py_ sur la carte à la place de client.py et modifiez la variable _filename_ dans auto-join-python.py pour donner celle de attack_monitor.py
+Afin de monitorer l'attaque, installez le fichier _attack_monitor.py_ sur la carte à la place de client.py et modifiez la valeur de la variable _filename_ dans auto-join-python.py pour donner le nom de attack_monitor.py
