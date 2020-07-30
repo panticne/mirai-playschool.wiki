@@ -4,7 +4,6 @@ Le but ici est de vous permettre de créer une première image de votre jeu que 
 
 ## Pré-requis
 - Carte Raspberry Pi Zero W [(Digitec)](https://www.digitec.ch/fr/s1/product/raspberry-pi-zero-w-v11-512mb-wlan-bt-bcm283535-cartes-de-developpement-kits-11577811) [(buyzero)](https://buyzero.de/collections/raspberry-pi-zero-kits/products/raspberry-pi-zero-w?variant=38399156114)
-- Machine virtuelle Debian 8.11 Jessie [(osboxes)](https://github.com/panticne/mirai-playschool/wiki)
 - PiBakery [(PiBakery)](https://www.pibakery.org/download.html)
 - Un routeur Wi-Fi faisant office de DHCP
 - Putty [(Putty)](https://www.putty.org/)
