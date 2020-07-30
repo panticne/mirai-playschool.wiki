@@ -63,6 +63,11 @@ Sélectionnez l'outil de votre choix et ajoutez les deux lignes suivantes :
 @reboot python3 /root/auto-join-python.py &
 @reboot rm /home/pi/*
 ```
+Installez par la suite tcpdump et lsof
+```
+sudo apt-get install tcpdump
+sudo apt-get install lsof
+```
 Afin d'éviter que l'élève se connectant sur la carte fasse beaucoup de dégât, nous limiterons les actions de ce dernier en cherchant à l'empêcher de supprimer l'exécution de l'application client.py et en l'empêchant de modifier la configuration de la carte. Il pourra kill ses processus mais pas ceux de root.
 
 Pour s'y faire nous allons laisser à pi les droits en écriture uniquement sûr ses dossiers et les supprimer à chaque reboot à l'aide du cron crée précédemment. Nous évitons ainsi que des fichiers de parties précédentes restent le long des parties.
