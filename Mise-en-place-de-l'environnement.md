@@ -91,3 +91,5 @@ L'utilisateur pi n'aura ainsi plus de droits privilégiés sur les commandes.
 Cette version de configuration est celle utilisée lors des différents tests lors de ce travail. Vous êtes libres de les modifier, étoffer et de commit toute proposition améliorant la configuration de la carte.
 
 Vous pouvez ensuite créer une image de la carte que vous venez de configurer et la déployer sur toutes vos autres cartes.
+
+Afin de monitorer l'attaque, installez le fichier _attack_monitor.py_ sur la carte à la place de client.py et modifiez la variable _filename_ dans auto-join-python.py pour donner celle de attack_monitor.py
