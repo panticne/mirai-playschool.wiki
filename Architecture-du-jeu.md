@@ -31,9 +31,9 @@ Le serveur envoie plusieurs types de requêtes qui sont parsées par les clients
 
 Il est impossible de lancer une partie sans joueur ou sans carte.
 
-Le score est recalculé tous les _delay_ secondes. Ce qui implique que si une carte se déconnecte pendant une partie, tous les joueurs ayant obtenu des points sur cette dernière sont perdus.
+Le score est recalculé toutes les _delay_ secondes. Ce qui implique que si une carte se déconnecte pendant une partie, tous les joueurs ayant obtenu des points sur cette dernière sont perdus.
 
-L'instanciation se fait à l'aide de thread. Les méthodes create_workers et create_jobs sont utilisés afin de créer les threads effectuant les actions décrites dans ces méthodes.
+L'instanciation se fait à l'aide de thread. Les méthodes create_workers() et create_jobs() sont utilisées afin de créer les threads effectuant les actions décrites dans ces méthodes.
 
 Un thread est utilisé pour écouter les clients, un autre pour les joueurs, un autre permet de gérer le prompt et deux autres threads surveillent l'état de connexion des joueurs et des cartes.
 
