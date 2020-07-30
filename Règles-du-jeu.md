@@ -9,7 +9,7 @@ Les élèves se connecteront au réseau et s'annonceront auprès du serveur
 ```
 python3 client-annonce-joueur.py
 ```
-L'attribution des points ne se fait que lorsque le serveur de jeu aura lancé la partie. Il est interdit de lancer son botnet avant que la partie n'ait commencé.
+L'attribution des points ne se fait que lorsque le serveur de jeu aura lancé la partie. Il est interdit de lancer son botnet avant que la partie n'ait commencé. Et il est interdit de se connecter sur les cartes à l'aide du socket utilisé pour monitorer une partie.
 
 Le score s'affichera périodiquement sur le prompt du Maître du jeu et arrivé à la fin du temps imparti, le gagnant sera désigné.
 
