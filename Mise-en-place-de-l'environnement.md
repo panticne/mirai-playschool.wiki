@@ -7,6 +7,7 @@ Le but ici est de vous permettre de créer une première image de votre jeu que 
 - PiBakery [(PiBakery)](https://www.pibakery.org/download.html)
 - Un routeur Wi-Fi faisant office de DHCP
 - Putty [(Putty)](https://www.putty.org/)
+- Contenu du dossier MJ
 ## Installation
 
 Une fois PiBakery installé, créez votre recette contenant : 
