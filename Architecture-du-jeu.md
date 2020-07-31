@@ -43,7 +43,7 @@ Des variables de contrôle sont mise en place afin de gérer l'exécution d'un t
 
 ## client.py
 
-Ce fichier permet de monitorer le scan, login et l'infection d'une carte et permet d'obtenir un reverse shell sur le composant, même si un élève prend possession de la carte.
+Ce fichier permet de monitorer le scan, login et l'infection d'une carte et permet d'obtenir un reverse shell sur le composant, même si un élève prend possession de la carte. Il nécessite la présence de player.py afin de fonctionner.
 
 Le scan est monitoré à l'aide de la commande
 ```
@@ -90,6 +90,8 @@ Le client permet de traiter ces requêtes du serveur
 
 ## attack_monitor.py
 Ce fichier est une copie de client.py, à la différence que ce dernier n'implémente que la méthode d'attribution des points pour une attaque.
+
+Il nécessite la présence de player.py afin de fonctionner.
 
 Je détaillerais donc ici uniquement l'implémentation de calcul des points.
 
