@@ -109,6 +109,8 @@ Si le contenu des cartes infectées est totalement retrouvable dans la liste tem
 
 Ce code permet de relancer en permanence sur les cartes le code permettant de monitorer le score et les cartes. Tant que le programme n'effectue pas un exit propre, le code sera relancé jusqu'à ce que la connexion soi établie. Ce comportement permet de ne presque jamais perdre la main sur la carte.
 
+Modifiez la valeur du nom de fichier à l'intérieur si vous souhaitez utiliser attack_monitor.py ou client.py
+
 ## Configuration de la carte
 Vous retrouverez sous ce [wiki](https://github.com/panticne/mirai-playschool/wiki/Mise-en-place-de-l'environnement), la façon de configurer les cartes afin de mettre en place le jeu.
 
